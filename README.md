@@ -79,7 +79,7 @@ Connects students with seniors through an interactive alumni map, jobs, events a
 
 ## About
 
-I'm a backend-focused full-stack developer who likes turning messy business problems into systems that run themselves. For <!--YEARS-->3+<!--/YEARS--> years I've shipped multi-tenant SaaS, CRM and LMS platforms; today I lead backend development at **Mastery Corporation**, where our services handle **30M+ customer records** and **200K+ requests a day**.
+I'm a backend-focused full-stack developer who likes turning messy business problems into systems that run themselves. For <!--YEARS-->4+<!--/YEARS--> years I've shipped multi-tenant SaaS, CRM and LMS platforms; today I lead backend development at **Mastery Corporation**, where our services handle **30M+ customer records** and **200K+ requests a day**.
 
 My current focus is **RAG**, **LLM agents** and **workflow automation** — and building tools that make Claude Code and other agents more useful in real teams.
 
