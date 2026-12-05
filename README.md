@@ -79,9 +79,44 @@ Connects students with seniors through an interactive alumni map, jobs, events a
 
 ## About
 
-I'm a backend-focused full-stack developer who likes turning messy business problems into systems that run themselves. For <!--YEARS-->4+<!--/YEARS--> years I've shipped multi-tenant SaaS, CRM and LMS platforms; today I lead backend development at **Mastery Corporation**, where our services handle **30M+ customer records** and **200K+ requests a day**.
+Hey, I'm **Twaha** 👋 — a backend-focused full-stack developer from Khulna, Bangladesh, who likes turning messy business problems into systems that run themselves.
 
-My current focus is **RAG**, **LLM agents** and **workflow automation** — and building tools that make Claude Code and other agents more useful in real teams.
+For <!--YEARS-->4+<!--/YEARS--> years I've been shipping multi-tenant SaaS, CRM and LMS platforms. Today I lead a backend team whose services handle **30M+ customer records** and **200K+ requests a day**. Outside of work hours I'm deep into **RAG**, **LLM agents** and **workflow automation**, and I publish open-source tools that make Claude Code more useful for real teams.
+
+But code is only half the story — I've spent just as much time **building a programming community** as building software.
+
+- 🔭 **Right now:** leading backend development and wrapping up my BSc thesis in computer vision
+- 🤖 **Exploring:** agentic RAG, LangGraph workflows and MCP servers
+- 🏆 **Competitive programmer:** ICPC Asia Dhaka Regional contestant — 2021, 2023, 2024
+- 🎤 **Community builder:** Convener of the NUBTK Programming Community — organized and hosted university programming contests
+- 🏏 **Off the keyboard:** you'll usually find me on the cricket field
+- 💬 **Ask me about:** Node.js, NestJS, system design, RAG pipelines, competitive programming — or last night's match
+- ⚡ **Fun fact:** I laugh at the most serious moments
+
+<details>
+<summary><b>🎤 Community & leadership</b> — <i>click to expand</i></summary>
+<br/>
+
+As **Convener of the NUBTK Programming Community** (2023 – 2026), I helped grow competitive programming at my university from the ground up:
+
+- 🏁 **Organized and hosted programming contests**, including the Intra University Programming Contest (IUPC), where I also mentored participating teams
+- 🧑‍💻 **Ran regular coding sessions and workshops** on algorithms, problem solving and web development
+- 🤝 **Mentored junior students** and helped teams prepare for ICPC and national-level contests
+- 🏫 **Worked with faculty** to build a supportive community focused on skills, teamwork and a love of problem solving
+
+Before that, I taught **Python to 100+ school students** (classes 6 – 10) as a trainer in the ICT Division's *School of Future* program — my first taste of how rewarding it is to explain things well.
+
+</details>
+
+<details>
+<summary><b>🏏 Off the keyboard</b> — <i>click to expand</i></summary>
+<br/>
+
+Cricket is my favourite way to unplug. Whenever I get a free afternoon, I'm out on the field with friends — and if there's a match on TV, you'll know where I am.
+
+It turns out a tight game and a production incident need the same things: stay calm, read the situation, trust your team, and adapt fast.
+
+</details>
 
 ## Research
 
@@ -121,8 +156,6 @@ Deep learning and signal processing to detect AFib from ECG recordings.
 </tr>
 </table>
 
-- 👨‍🏫 **Convener, NUBTK Programming Community** (2023 – 2026) — running contests, workshops and mentoring sessions
-- 🐍 **Python Trainer, School of Future** — ICT Division, Government of Bangladesh; taught 100+ school students
 
 ## Certificates
 
