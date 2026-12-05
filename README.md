@@ -47,10 +47,10 @@ Open-source tools I publish for AI-assisted development.
 <a href="https://carrent-frontend.pages.dev"><img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_800,h_450/v1788151235/portfolio/projects/bestcare-hero-preview.png" alt="Best Car" /></a>
 
 **Best Car** · Agentic AI car-rental platform <br/>
-Microservices platform with a multilingual AI concierge powered by RAG (Gemini embeddings + BM25 hybrid search) and fleet analytics.
+Microservices platform with a multilingual AI concierge (Bangla, English and Banglish). Its RAG service plans each query, combines SQL lookups with pgvector semantic search, keeps conversation memory and re-indexes data in the background as it changes.
 
-<sub>Next.js 15 · NestJS · FastAPI · Gemini · Docker · Cloudflare</sub> <br/>
-<a href="https://carrent-frontend.pages.dev">Live</a> · <a href="https://github.com/twahanur/best-care-frontend">Frontend</a> · <a href="https://github.com/twahanur/best-care-backend">Backend</a>
+<sub>Next.js 15 · NestJS · FastAPI · PostgreSQL + pgvector · Gemini · Docker</sub> <br/>
+<a href="https://carrent-frontend.pages.dev">Live</a> · <a href="https://github.com/twahanur/best-care-frontend">Frontend</a> · <a href="https://github.com/twahanur/best-care-backend">Backend</a> · <a href="https://github.com/twahanur/best-care-backend/tree/main/ai-service"><b>RAG pipeline code</b></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://seniorkoi.twahanur.dev"><img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_800,h_450/v1786363679/portfolio/general/xxana2ggmeswgoowjpsg.png" alt="SeniorKoi" /></a>
@@ -70,7 +70,6 @@ Connects students with seniors through an interactive alumni map, jobs, events a
 
 | Project | What it is | Links |
 |---|---|---|
-| **Mastery CDM** | Multi-tenant customer data & CRM platform · 30M+ records, 200K+ requests/day | Production |
 | **eFootball Tournament Pro** | Real-time brackets, result confirmation and standings with Socket.IO | [Live](https://tournament.twahanur.dev) |
 | **ZenBoard** | Kanban project management with RBAC and real-time sync | [Live](https://zenboard.vercel.app) · [Code](https://github.com/twahanur/ph-task-management-frontend) |
 | **AI Content Factory** | n8n + NestJS + Gemini content automation with multi-channel publishing | — |
@@ -78,6 +77,22 @@ Connects students with seniors through an interactive alumni map, jobs, events a
 | **AttendanceTracker** | Attendance logging with a configurable security engine and scheduled emails | [Live](https://attendance-tracker-demo.vercel.app) |
 
 </details>
+
+## Case Study: Scaling a Multi-Tenant CDM
+
+<img width="100%" src="./assets/cdm-architecture.svg" alt="CDM architecture: tenant apps, API service, relational database, Redis + BullMQ queues and background workers" />
+
+**The problem.** Many organizations needed to manage their customer data on one shared platform — each tenant strictly isolated, at a scale of tens of millions of records, without the API slowing down as data and traffic grew.
+
+**What I did** (as backend lead, from design to production):
+
+- **Designed tenant isolation into the data model and API layer** — JWT authentication and role-based access are checked per tenant on every request, so no organization can ever read another's data.
+- **Moved heavy work off the request path.** Long-running data processing, webhooks and scheduled jobs run on Redis + BullMQ queues with retries, so API responses stay fast no matter how much work is in flight.
+- **Hunted down bottlenecks** with profiling, query and index tuning and API redesign — cutting average latency by 120–250 ms.
+
+**The result.** The platform now serves **200K+ requests a day** across **30M+ customer records**, with **30% faster API responses**.
+
+<sub>Node.js · Express · TypeScript · Prisma · Redis · BullMQ · Docker</sub>
 
 ## About
 
@@ -122,7 +137,7 @@ It turns out a tight game and a production incident need the same things: stay c
 
 ## Research
 
-**[ModernCOSNet — Camouflaged Object Segmentation](https://github.com/twahanur/modern_cos-segmentation)** · BSc thesis <br/>
+**ModernCOSNet — Camouflaged Object Segmentation** · BSc thesis <sub>(code private)</sub> <br/>
 A hybrid Transformer model (SegFormer-B3 + learnable FFT frequency enhancement + edge-aware refinement) for spotting objects that blend into their background.
 
 <p>
@@ -175,7 +190,7 @@ Deep learning and signal processing to detect AFib from ECG recordings.
 ## Stack
 
 **AI & LLM** — LangChain, LangGraph, LlamaIndex, OpenAI, Claude, Gemini, Hugging Face, Ollama, MCP <br/>
-**Retrieval** — pgvector, Pinecone, ChromaDB, FAISS, embeddings, BM25 & hybrid search, re-ranking <br/>
+**Retrieval** — pgvector, Pinecone, ChromaDB, FAISS, embeddings, BM25 & hybrid search, re-ranking — *see it in production in [Best Car's RAG service](https://github.com/twahanur/best-care-backend/tree/main/ai-service)* <br/>
 **Automation** — n8n, BullMQ, Redis, webhooks, cron, GitHub Actions <br/>
 **Machine Learning** — PyTorch, Hugging Face Transformers, scikit-learn, OpenCV
 
