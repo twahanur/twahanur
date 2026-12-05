@@ -16,7 +16,7 @@
 <br/>
 
 <!--START_SECTION:streak-->
-<p align="center"><img width="100%" src="./assets/last-30-days.svg" alt="Days coded in the last 30 days" /></p>
+<p align="center"><img width="100%" src="./assets/last-30-days.svg?v=2026-12-05-23-1-912" alt="23/30 days coded in the last 30 days · current streak 1 day" /></p>
 <!--END_SECTION:streak-->
 
 <br/>
