@@ -79,37 +79,37 @@ Connects students with seniors through an interactive alumni map, jobs, events a
 
 ## About
 
-Hey, I'm **Twaha** 👋 — a backend-focused full-stack developer from Khulna, Bangladesh, who likes turning messy business problems into systems that run themselves.
+Hey, I'm **Twaha** — a backend-focused full-stack developer from Khulna, Bangladesh, who likes turning messy business problems into systems that run themselves.
 
 For <!--YEARS-->4+<!--/YEARS--> years I've been shipping multi-tenant SaaS, CRM and LMS platforms. Today I lead a backend team whose services handle **30M+ customer records** and **200K+ requests a day**. Outside of work hours I'm deep into **RAG**, **LLM agents** and **workflow automation**, and I publish open-source tools that make Claude Code more useful for real teams.
 
 But code is only half the story — I've spent just as much time **building a programming community** as building software.
 
-- 🔭 **Right now:** leading backend development and wrapping up my BSc thesis in computer vision
-- 🤖 **Exploring:** agentic RAG, LangGraph workflows and MCP servers
-- 🏆 **Competitive programmer:** ICPC Asia Dhaka Regional contestant — 2021, 2023, 2024
-- 🎤 **Community builder:** Convener of the NUBTK Programming Community — organized and hosted university programming contests
-- 🏏 **Off the keyboard:** you'll usually find me on the cricket field
-- 💬 **Ask me about:** Node.js, NestJS, system design, RAG pipelines, competitive programming — or last night's match
-- ⚡ **Fun fact:** I laugh at the most serious moments
+- **Right now:** leading backend development and wrapping up my BSc thesis in computer vision
+- **Exploring:** agentic RAG, LangGraph workflows and MCP servers
+- **Competitive programmer:** ICPC Asia Dhaka Regional contestant — 2021, 2023, 2024
+- **Community builder:** Convener of the NUBTK Programming Community — organized and hosted university programming contests
+- **Off the keyboard:** you'll usually find me on the cricket field
+- **Ask me about:** Node.js, NestJS, system design, RAG pipelines, competitive programming — or last night's match
+- **Fun fact:** I laugh at the most serious moments
 
 <details>
-<summary><b>🎤 Community & leadership</b> — <i>click to expand</i></summary>
+<summary><b>Community & leadership</b> — <i>click to expand</i></summary>
 <br/>
 
 As **Convener of the NUBTK Programming Community** (2023 – 2026), I helped grow competitive programming at my university from the ground up:
 
-- 🏁 **Organized and hosted programming contests**, including the Intra University Programming Contest (IUPC), where I also mentored participating teams
-- 🧑‍💻 **Ran regular coding sessions and workshops** on algorithms, problem solving and web development
-- 🤝 **Mentored junior students** and helped teams prepare for ICPC and national-level contests
-- 🏫 **Worked with faculty** to build a supportive community focused on skills, teamwork and a love of problem solving
+- **Organized and hosted programming contests**, including the Intra University Programming Contest (IUPC), where I also mentored participating teams
+- **Ran regular coding sessions and workshops** on algorithms, problem solving and web development
+- **Mentored junior students** and helped teams prepare for ICPC and national-level contests
+- **Worked with faculty** to build a supportive community focused on skills, teamwork and a love of problem solving
 
 Before that, I taught **Python to 100+ school students** (classes 6 – 10) as a trainer in the ICT Division's *School of Future* program — my first taste of how rewarding it is to explain things well.
 
 </details>
 
 <details>
-<summary><b>🏏 Off the keyboard</b> — <i>click to expand</i></summary>
+<summary><b>Off the keyboard</b> — <i>click to expand</i></summary>
 <br/>
 
 Cricket is my favourite way to unplug. Whenever I get a free afternoon, I'm out on the field with friends — and if there's a match on TV, you'll know where I am.
@@ -159,16 +159,16 @@ Deep learning and signal processing to detect AFib from ECG recordings.
 
 ## Certificates
 
-| | Certificate | Issuer | Date |
-|:-:|---|---|---|
-| 🏆 | [ICPC Asia Dhaka Regional Contest 2024](https://i.ibb.co.com/Df21M9kS/2025-ICPC-Asia-Dhaka-2024-Kazi-Md-Twahanur-Rahman-Twaha-HONORABLE-pdf.png) | ICPC | 2025 |
-| 🏆 | [ICPC Asia Dhaka Preliminary 2023](https://i.ibb.co.com/J0SygYP/2024-ICPC-2023-Asia-Dhaka-Preli-Kazi-Md-Twahanur-Rahman-Twaha-CHALLENGE-pdf.png) | ICPC | 2024 |
-| 🏆 | [ICPC Asia Dhaka Preliminary 2022](https://i.ibb.co.com/Y7N9k0xX/2022-ICPC-Asia-Dhaka-Preliminary-C-Kazi-Md-Twahanur-Rahman-Twaha-HONORABLE-pdf.png) | ICPC | 2022 |
-| 🥈 | [Intra NUBTK Programming Contest 2023 — Runner-up](https://i.ibb.co/gb0jv8sn/ICCP-NUBTK-RUNNER-UP-2023.jpg) | NUBTK | 2023 |
-| 🐍 | [Python Trainer Certificate](https://i.ibb.co/pvLhWX8Y/ICT-ministry-Python-Trainer.jpg) | ICT Division, Bangladesh | 2023 |
-| 🐹 | [Golang Backend Development](https://res.cloudinary.com/dry5xkly0/image/upload/v1784183308/portfolio/general/zw788odbl3tehgonpuph.png) | Interactive Cares | 2026 |
-| 🌐 | [Advanced Next Level Web Development](https://res.cloudinary.com/dry5xkly0/image/upload/v1781755346/portfolio/general/ckslulwtypyn3lznxkto.png) | Programming Hero | 2023 |
-| 🌐 | [Complete Web Development Course](https://i.ibb.co.com/VY80Kdd8/Complete-Web-Development-pdf.png) | Programming Hero | 2023 |
+| Certificate | Issuer | Date |
+|---|---|---|
+| [ICPC Asia Dhaka Regional Contest 2024](https://i.ibb.co.com/Df21M9kS/2025-ICPC-Asia-Dhaka-2024-Kazi-Md-Twahanur-Rahman-Twaha-HONORABLE-pdf.png) | ICPC | 2025 |
+| [ICPC Asia Dhaka Preliminary 2023](https://i.ibb.co.com/J0SygYP/2024-ICPC-2023-Asia-Dhaka-Preli-Kazi-Md-Twahanur-Rahman-Twaha-CHALLENGE-pdf.png) | ICPC | 2024 |
+| [ICPC Asia Dhaka Preliminary 2022](https://i.ibb.co.com/Y7N9k0xX/2022-ICPC-Asia-Dhaka-Preliminary-C-Kazi-Md-Twahanur-Rahman-Twaha-HONORABLE-pdf.png) | ICPC | 2022 |
+| [Intra NUBTK Programming Contest 2023 — Runner-up](https://i.ibb.co/gb0jv8sn/ICCP-NUBTK-RUNNER-UP-2023.jpg) | NUBTK | 2023 |
+| [Python Trainer Certificate](https://i.ibb.co/pvLhWX8Y/ICT-ministry-Python-Trainer.jpg) | ICT Division, Bangladesh | 2023 |
+| [Golang Backend Development](https://res.cloudinary.com/dry5xkly0/image/upload/v1784183308/portfolio/general/zw788odbl3tehgonpuph.png) | Interactive Cares | 2026 |
+| [Advanced Next Level Web Development](https://res.cloudinary.com/dry5xkly0/image/upload/v1781755346/portfolio/general/ckslulwtypyn3lznxkto.png) | Programming Hero | 2023 |
+| [Complete Web Development Course](https://i.ibb.co.com/VY80Kdd8/Complete-Web-Development-pdf.png) | Programming Hero | 2023 |
 
 ## Stack
 
