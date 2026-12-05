@@ -21,6 +21,11 @@
   <img src="https://img.shields.io/badge/Status-Open%20to%20opportunities-success?style=flat-square" alt="Open to opportunities" />
 </p>
 
+<!-- ═══════════ LAST 30 DAYS — auto-updated daily by .github/workflows/streak.yml ═══════════ -->
+<!--START_SECTION:streak-->
+<p align="center"><sub>Streak details will appear here after the first run of the "Update Coding Streak" workflow.</sub></p>
+<!--END_SECTION:streak-->
+
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" /> About Me
 
@@ -42,15 +47,12 @@ const twahanur = {
 <br clear="right" />
 
 <!-- ═══════════════════════════ STREAK ═══════════════════════════ -->
-## 🔥 Coding Streak
+## 🔥 Streak & Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=twahanur&theme=radical&hide_border=true&border_radius=14&background=0D1117&ring=A78BFA&fire=FF6B35&currStreakLabel=A78BFA&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
 </p>
 
-<!--START_SECTION:streak-->
-<p align="center"><sub>Streak details will appear here after the first run of the "Update Coding Streak" workflow.</sub></p>
-<!--END_SECTION:streak-->
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=twahanur&bg_color=0D1117&color=A78BFA&line=7F5AF0&point=2CB67D&area=true&area_color=7F5AF0&hide_border=true&radius=14&custom_title=Contributions%20in%20the%20last%2031%20days" alt="Last 31 days activity" />
