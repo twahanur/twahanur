@@ -1,87 +1,168 @@
-<h1 align="center">Kazi Md Twahanur Rahman</h1>
+<a href="https://twahanur.dev"><img width="100%" src="./assets/hero.svg" alt="Twahanur Rahman — AI Automation & Full-Stack Developer" /></a>
 
 <p align="center">
-  <a href="https://twahanur.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1200&color=8B949E&center=true&vCenter=true&width=560&height=30&lines=AI+Automation+%26+Full-Stack+Developer;Building+RAG+systems+and+LLM+workflows;Backend+Team+Lead+%C2%B7+Mastery+Corporation" alt="AI Automation & Full-Stack Developer" />
-  </a>
+  <a href="https://twahanur.dev"><img src="https://img.shields.io/badge/twahanur.dev-161b22?style=flat-square&logo=googlechrome&logoColor=3fb950" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/twahanur"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
+  <a href="https://drive.google.com/file/d/19THHHvkrVSBrvGNpdBjUAqpNPg74INZl/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-161b22?style=flat-square&logo=readdotcv&logoColor=e6edf3" alt="Resume" /></a>
+  <a href="mailto:twahanur.rahman@gmail.com"><img src="https://img.shields.io/badge/twahanur.rahman@gmail.com-161b22?style=flat-square&logo=gmail&logoColor=ea4335" alt="Email" /></a>
+  <a href="https://twitter.com/twahanur"><img src="https://img.shields.io/badge/@twahanur-161b22?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
-
-<p align="center">
-  <a href="https://twahanur.dev">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/twahanur">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://drive.google.com/file/d/19THHHvkrVSBrvGNpdBjUAqpNPg74INZl/view?usp=drive_link">Resume</a> &nbsp;·&nbsp;
-  <a href="mailto:twahanur.rahman@gmail.com">Email</a>
-</p>
-
-<br/>
 
 <!--START_SECTION:streak-->
 <p align="center"><img width="100%" src="./assets/last-30-days.svg?v=2026-12-05-23-1-912" alt="23/30 days coded in the last 30 days · current streak 1 day" /></p>
 <!--END_SECTION:streak-->
 
+## Built for Claude Code
+
+Open-source tools I publish for AI-assisted development.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/twahanur/cu-clickup"><img width="100%" src="./assets/card-clickup-flow.svg" alt="clickup-flow" /></a>
+<p align="center">
+  <a href="https://www.npmjs.com/package/clickup-flow"><img src="https://img.shields.io/npm/dm/clickup-flow?style=flat-square&label=downloads%2Fmonth&color=3fb950&labelColor=161b22" alt="npm downloads per month" /></a>
+  <a href="https://www.npmjs.com/package/clickup-flow"><img src="https://img.shields.io/npm/dt/clickup-flow?style=flat-square&label=total&color=3fb950&labelColor=161b22" alt="npm total downloads" /></a>
+  <a href="https://www.npmjs.com/package/clickup-flow"><img src="https://img.shields.io/npm/v/clickup-flow?style=flat-square&label=npm&color=58a6ff&labelColor=161b22" alt="npm version" /></a>
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/twahanur/gta6-clipper"><img width="100%" src="./assets/card-stream-clipper.svg" alt="Stream Clipper" /></a>
+<p align="center">
+  <a href="https://github.com/twahanur/gta6-clipper"><img src="https://img.shields.io/github/stars/twahanur/gta6-clipper?style=flat-square&label=stars&color=58a6ff&labelColor=161b22" alt="GitHub stars" /></a>
+  <a href="https://github.com/twahanur/gta6-clipper"><img src="https://img.shields.io/github/forks/twahanur/gta6-clipper?style=flat-square&label=forks&color=58a6ff&labelColor=161b22" alt="GitHub forks" /></a>
+  <img src="https://img.shields.io/badge/runs-locally-3fb950?style=flat-square&labelColor=161b22" alt="Runs locally" />
+</p>
+</td>
+</tr>
+</table>
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://carrent-frontend.pages.dev"><img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_800,h_450,g_auto/v1788151235/portfolio/projects/bestcare-hero-preview.png" alt="Best Car" /></a>
+
+**Best Car** · Agentic AI car-rental platform <br/>
+Microservices platform with a multilingual AI concierge powered by RAG (Gemini embeddings + BM25 hybrid search) and fleet analytics.
+
+<sub>Next.js 15 · NestJS · FastAPI · Gemini · Docker · Cloudflare</sub> <br/>
+<a href="https://carrent-frontend.pages.dev">Live</a> · <a href="https://github.com/twahanur/best-care-frontend">Frontend</a> · <a href="https://github.com/twahanur/best-care-backend">Backend</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://seniorkoi.twahanur.dev"><img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_800,h_450,g_auto/v1786363679/portfolio/general/xxana2ggmeswgoowjpsg.png" alt="SeniorKoi" /></a>
+
+**SeniorKoi** · Alumni directory & mentorship network <br/>
+Connects students with seniors through an interactive alumni map, jobs, events and messaging — on a serverless edge stack.
+
+<sub>Next.js 14 · NestJS · Prisma · Cloudflare Workers & D1</sub> <br/>
+<a href="https://seniorkoi.twahanur.dev">Live</a>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
 <br/>
 
-### About
+| Project | What it is | Links |
+|---|---|---|
+| **Mastery CDM** | Multi-tenant customer data & CRM platform · 30M+ records, 200K+ requests/day | Production |
+| **eFootball Tournament Pro** | Real-time brackets, result confirmation and standings with Socket.IO | [Live](https://tournament.twahanur.dev) |
+| **ZenBoard** | Kanban project management with RBAC and real-time sync | [Live](https://zenboard.vercel.app) · [Code](https://github.com/twahanur/ph-task-management-frontend) |
+| **AI Content Factory** | n8n + NestJS + Gemini content automation with multi-channel publishing | — |
+| **Swan & Sparkle** | Booking, pricing and staff scheduling for a cleaning business | [Live](https://swanandsparkle.com/) |
+| **AttendanceTracker** | Attendance logging with a configurable security engine and scheduled emails | [Live](https://attendance-tracker-demo.vercel.app) |
 
-I build production backends and AI-driven automation. For the past 3+ years I've shipped multi-tenant SaaS, CRM and LMS platforms — currently leading backend development at **Mastery Corporation**, where our systems handle **30M+ customer records** and **200K+ requests a day**.
+</details>
 
-Lately my focus is on **retrieval-augmented generation**, **LLM agents** and **workflow automation**, alongside thesis research in deep learning for computer vision and ECG signal analysis.
+## About
 
-<br/>
+I'm a backend-focused full-stack developer who likes turning messy business problems into systems that run themselves. For 3+ years I've shipped multi-tenant SaaS, CRM and LMS platforms; today I lead backend development at **Mastery Corporation**, where our services handle **30M+ customer records** and **200K+ requests a day**.
 
-### Selected Work
+My current focus is **RAG**, **LLM agents** and **workflow automation** — and building tools that make Claude Code and other agents more useful in real teams.
 
-**[SeniorKoi](https://seniorkoi.twahanur.dev)** — Alumni network connecting students with seniors: interactive alumni map, jobs and events, messaging and career insights. <br/>
-<sub>Next.js · TypeScript · Node.js · Leaflet</sub>
+## Research
 
-**Mastery CDM** — Multi-tenant customer data and CRM platform. Led system design and backend; improved API response time by 30%. <br/>
-<sub>Node.js · TypeScript · Prisma · Redis · BullMQ</sub>
+**[ModernCOSNet — Camouflaged Object Segmentation](https://github.com/twahanur/modern_cos-segmentation)** · BSc thesis <br/>
+A hybrid Transformer model (SegFormer-B3 + learnable FFT frequency enhancement + edge-aware refinement) for spotting objects that blend into their background.
 
-**Mastery E-Learning** — Full-stack learning platform with course management, authentication and automated background workflows. <br/>
-<sub>React · Express · PostgreSQL</sub>
+<p>
+  <img src="https://img.shields.io/badge/IoU-0.735-3fb950?style=flat-square&labelColor=161b22" />
+  <img src="https://img.shields.io/badge/F--measure-0.826-3fb950?style=flat-square&labelColor=161b22" />
+  <img src="https://img.shields.io/badge/MAE-0.056-3fb950?style=flat-square&labelColor=161b22" />
+  <img src="https://img.shields.io/badge/dataset-CAMO-58a6ff?style=flat-square&labelColor=161b22" />
+</p>
 
-**AI Task Automation** — RAG-based assistant and automated pipelines for mail, reminders and task tracking. <br/>
-<sub>LangChain · OpenAI · Vector search · Cron</sub>
+**Automated Atrial Fibrillation Detection** · in progress <br/>
+Deep learning and signal processing to detect AFib from ECG recordings.
 
-<br/>
+## Activities
 
-### Research
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
+<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320,g_auto/v1783052136/portfolio/general/z4zcp24nap9izkn0ct9y.jpg" alt="ICPC Regional 2024" /><br/>
+<b>ICPC Asia Dhaka Regional</b><br/><sub>Team NUBTK_Atomic · Dec 2024</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320,g_auto/v1783052432/portfolio/general/awj6lobhd7xbknae8d3y.jpg" alt="Intra University Programming Contest 2023" /><br/>
+<b>Intra University Programming Contest</b><br/><sub>Team INNOVATORS · Dec 2023</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320,g_auto/v1783053674/portfolio/general/pgldn07swaw5y5jv4zuy.jpg" alt="Hero Union 2026" /><br/>
+<b>Hero Union 2026</b><br/><sub>Programming Hero alumni · Jun 2026</sub>
+</td>
+<td width="25%" align="center" valign="top">
+<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320,g_auto/v1783052639/portfolio/general/mnfmwmmoemd31k4idz4o.jpg" alt="bdapps National Hackathon" /><br/>
+<b>bdapps National Hackathon</b><br/><sub>Participant · May 2022</sub>
+</td>
+</tr>
+</table>
 
-**[Camouflaged Object Segmentation](https://github.com/twahanur/modern_cos-segmentation)** — Transformer-based model (SegFormer-B3 with frequency-domain enhancement and edge-aware refinement). On CAMO: IoU 0.735 · F-measure 0.826 · MAE 0.056.
+- 👨‍🏫 **Convener, NUBTK Programming Community** (2023 – 2026) — running contests, workshops and mentoring sessions
+- 🐍 **Python Trainer, School of Future** — ICT Division, Government of Bangladesh; taught 100+ school students
 
-**Automated Atrial Fibrillation Detection** — Deep learning and signal processing for AFib detection from ECG. *In progress.*
+## Certificates
 
-<br/>
+| | Certificate | Issuer | Date |
+|:-:|---|---|---|
+| 🏆 | [ICPC Asia Dhaka Regional Contest 2024](https://i.ibb.co.com/Df21M9kS/2025-ICPC-Asia-Dhaka-2024-Kazi-Md-Twahanur-Rahman-Twaha-HONORABLE-pdf.png) | ICPC | 2025 |
+| 🏆 | [ICPC Asia Dhaka Preliminary 2023](https://i.ibb.co.com/J0SygYP/2024-ICPC-2023-Asia-Dhaka-Preli-Kazi-Md-Twahanur-Rahman-Twaha-CHALLENGE-pdf.png) | ICPC | 2024 |
+| 🏆 | [ICPC Asia Dhaka Preliminary 2022](https://i.ibb.co.com/Y7N9k0xX/2022-ICPC-Asia-Dhaka-Preliminary-C-Kazi-Md-Twahanur-Rahman-Twaha-HONORABLE-pdf.png) | ICPC | 2022 |
+| 🥈 | [Intra NUBTK Programming Contest 2023 — Runner-up](https://i.ibb.co/gb0jv8sn/ICCP-NUBTK-RUNNER-UP-2023.jpg) | NUBTK | 2023 |
+| 🐍 | [Python Trainer Certificate](https://i.ibb.co/pvLhWX8Y/ICT-ministry-Python-Trainer.jpg) | ICT Division, Bangladesh | 2023 |
+| 🐹 | [Golang Backend Development](https://res.cloudinary.com/dry5xkly0/image/upload/v1784183308/portfolio/general/zw788odbl3tehgonpuph.png) | Interactive Cares | 2026 |
+| 🌐 | [Advanced Next Level Web Development](https://res.cloudinary.com/dry5xkly0/image/upload/v1781755346/portfolio/general/ckslulwtypyn3lznxkto.png) | Programming Hero | 2023 |
+| 🌐 | [Complete Web Development Course](https://i.ibb.co.com/VY80Kdd8/Complete-Web-Development-pdf.png) | Programming Hero | 2023 |
 
-### Experience
+## Experience
 
 | Role | Company | Period |
 |---|---|---|
-| Full-Stack Developer, Team Lead (Backend) | Mastery Corporation | 2025 – Present |
-| Full-Stack Developer | Code Prophet | 2024 – 2025 |
-| Full-Stack Developer (Frontend) | AhamedAiT | 2023 – 2024 |
+| **Full-Stack Developer, Team Lead (Backend)** | Mastery Corporation | 2025 – Present |
+| **Full-Stack Developer** | Code Prophet | 2024 – 2025 |
+| **Full-Stack Developer (Frontend)** | AhamedAiT | 2023 – 2024 |
 
-<br/>
+## Stack
 
-### Stack
+**AI & LLM** — LangChain, LangGraph, LlamaIndex, OpenAI, Claude, Gemini, Hugging Face, Ollama, MCP <br/>
+**Retrieval** — pgvector, Pinecone, ChromaDB, FAISS, embeddings, BM25 & hybrid search, re-ranking <br/>
+**Automation** — n8n, BullMQ, Redis, webhooks, cron, GitHub Actions <br/>
+**Machine Learning** — PyTorch, Hugging Face Transformers, scikit-learn, OpenCV
 
-**AI & LLM** — LangChain, LangGraph, LlamaIndex, OpenAI, Claude, Hugging Face, Ollama, MCP <br/>
-**Retrieval** — Pinecone, pgvector, ChromaDB, FAISS, embeddings, re-ranking, hybrid search <br/>
-**Automation** — BullMQ, Redis, n8n, webhooks, cron, GitHub Actions <br/>
-**Machine Learning** — PyTorch, Transformers, scikit-learn, OpenCV
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,express,nestjs,react,nextjs,tailwind,prisma,postgres,mongodb,redis,docker,pytorch,git,linux&theme=dark" alt="Tech stack" />
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,go,cpp,nodejs,nestjs,express,react,nextjs,tailwind,prisma,postgres,mongodb,redis,docker,cloudflare,pytorch,git,linux&theme=dark&perline=10" alt="Tech stack" />
 </p>
 
-<br/>
-
-### Activity
+## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=twahanur&theme=github_dark&hide_border=true&include_all_commits=true&show_icons=true&count_private=true&hide_title=false&border_radius=10" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=twahanur&theme=github_dark&hide_border=true&include_all_commits=true&show_icons=true&count_private=true&border_radius=10" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=twahanur&theme=github_dark&hide_border=true&layout=compact&langs_count=8&border_radius=10" alt="Top languages" />
 </p>
+
 
 <details>
 <summary>WakaTime coding stats</summary>
@@ -167,21 +248,11 @@ Python                   5 repos             █░░░░░░░░░░�
 
 <br/>
 
-### Recognition
-
-- ICPC Regional Contestant — 2021, 2023, 2024
-- Intra-Department Programming Contest — Runner-up 2023, 2nd Runner-up 2022
-- Convener, NUBTK Programming Community (2023 – 2026)
-- Python Trainer, School of Future, ICT Division Bangladesh
-
-<br/>
-
 <p align="center">
   <sub>
     <a href="https://codeforces.com/profile/twahanur">Codeforces</a> &nbsp;·&nbsp;
     <a href="https://www.leetcode.com/twahanur">LeetCode</a> &nbsp;·&nbsp;
     <a href="https://www.hackerrank.com/twahanur">HackerRank</a> &nbsp;·&nbsp;
-    <a href="https://twitter.com/twahanur">X</a> &nbsp;·&nbsp;
     <a href="https://www.buymeacoffee.com/twahanur">Buy me a coffee</a>
   </sub>
 </p>

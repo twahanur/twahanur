@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<style>.cur{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}.up{animation:u .8s ease backwards}@keyframes u{from{opacity:0;transform:translateY(8px)}}</style>
+<defs>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#21262d"/></pattern>
+ <radialGradient id="glow" cx="0.12" cy="0.1" r="0.7"><stop offset="0" stop-color="#3fb950" stop-opacity=".16"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".5" y=".5" width="839" height="299" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="1" y="1" width="838" height="298" rx="14" fill="url(#dots)"/>
+<rect x="1" y="1" width="838" height="298" rx="14" fill="url(#glow)"/>
+<g class="up">
+ <rect x="40" y="38" width="118" height="24" rx="12" fill="#0f2a17" stroke="#1f6f3a"/>
+ <circle cx="54" cy="50" r="4" fill="#3fb950"/>
+ <text x="64" y="54.5" fill="#3fb950" font-size="11.5" font-weight="600">Open to work</text>
+ <text x="40" y="108" fill="#e6edf3" font-size="34" font-weight="700">Twahanur Rahman</text>
+ <text x="40" y="138" fill="#8b949e" font-size="16">AI Automation &amp; Full-Stack Developer</text>
+ <text x="40" y="176" fill="#8b949e" font-size="13.5">I build production backends, RAG systems and</text>
+ <text x="40" y="196" fill="#8b949e" font-size="13.5">developer tools that run themselves.</text>
+ <line x1="40" y1="218" x2="460" y2="218" stroke="#21262d"/>
+ <text x="40" y="246" fill="#e6edf3" font-size="22" font-weight="700">3+</text><text x="40" y="266" fill="#8b949e" font-size="11">years shipping</text><text x="152" y="246" fill="#e6edf3" font-size="22" font-weight="700">30M+</text><text x="152" y="266" fill="#8b949e" font-size="11">records managed</text><text x="264" y="246" fill="#e6edf3" font-size="22" font-weight="700">200K+</text><text x="264" y="266" fill="#8b949e" font-size="11">requests / day</text><text x="376" y="246" fill="#e6edf3" font-size="22" font-weight="700">3×</text><text x="376" y="266" fill="#8b949e" font-size="11">ICPC Regionalist</text>
+</g>
+<g>
+ <rect x="490" y="38" width="310" height="228" rx="10" fill="#010409" stroke="#30363d"/>
+ <circle cx="508" cy="56" r="4.5" fill="#ff5f57"/><circle cx="523" cy="56" r="4.5" fill="#febc2e"/><circle cx="538" cy="56" r="4.5" fill="#28c840"/>
+ <line x1="490" y1="72" x2="800" y2="72" stroke="#21262d"/>
+ <text x="510" y="92" fill="#8b949e" font-size="12.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" xml:space="preserve"><tspan fill="#6e7681">// whoami.ts</tspan></text><text x="510" y="113" fill="#8b949e" font-size="12.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" xml:space="preserve"><tspan fill="#ff7b72">const</tspan> <tspan fill="#e6edf3">me</tspan> <tspan fill="#ff7b72">=</tspan> <tspan fill="#e6edf3">{</tspan></text><text x="510" y="134" fill="#8b949e" font-size="12.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" xml:space="preserve">  <tspan fill="#79c0ff">role</tspan>: <tspan fill="#a5d6ff">"Backend Team Lead"</tspan>,</text><text x="510" y="155" fill="#8b949e" font-size="12.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" xml:space="preserve">  <tspan fill="#79c0ff">builds</tspan>: [<tspan fill="#a5d6ff">"RAG"</tspan>, <tspan fill="#a5d6ff">"Agents"</tspan>,</text><text x="510" y="176" fill="#8b949e" font-size="12.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" xml:space="preserve">           <tspan fill="#a5d6ff">"Automation"</tspan>],</text><text x="510" y="197" fill="#8b949e" font-size="12.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" xml:space="preserve">  <tspan fill="#79c0ff">ships</tspan>: <tspan fill="#a5d6ff">"Claude Code skills"</tspan>,</text><text x="510" y="218" fill="#8b949e" font-size="12.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" xml:space="preserve">  <tspan fill="#79c0ff">based</tspan>: <tspan fill="#a5d6ff">"Khulna, BD"</tspan>,</text><text x="510" y="239" fill="#8b949e" font-size="12.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" xml:space="preserve"><tspan fill="#e6edf3">};</tspan><tspan class="cur" fill="#3fb950">▍</tspan></text>
+</g>
+</svg>
