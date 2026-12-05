@@ -137,14 +137,6 @@ Deep learning and signal processing to detect AFib from ECG recordings.
 | 🌐 | [Advanced Next Level Web Development](https://res.cloudinary.com/dry5xkly0/image/upload/v1781755346/portfolio/general/ckslulwtypyn3lznxkto.png) | Programming Hero | 2023 |
 | 🌐 | [Complete Web Development Course](https://i.ibb.co.com/VY80Kdd8/Complete-Web-Development-pdf.png) | Programming Hero | 2023 |
 
-## Experience
-
-| Role | Company | Period |
-|---|---|---|
-| **Full-Stack Developer, Team Lead (Backend)** | Mastery Corporation | 2025 – Present |
-| **Full-Stack Developer** | Code Prophet | 2024 – 2025 |
-| **Full-Stack Developer (Frontend)** | AhamedAiT | 2023 – 2024 |
-
 ## Stack
 
 **AI & LLM** — LangChain, LangGraph, LlamaIndex, OpenAI, Claude, Gemini, Hugging Face, Ollama, MCP <br/>
