@@ -2,12 +2,11 @@ name: Update Coding Streak
 
 on:
   schedule:
-    - cron: "17 */2 * * *"  # every 2 hours: picks up commits from ALL your repos
-    - cron: "50 17 * * *"   # 11:50 PM Dhaka: final update before the day ends
+    # Runs at the close of each day (Dhaka time, UTC+6).
+    # 11:30 PM is the main run; 11:50 PM is a safety re-run in case GitHub delays the first one.
+    - cron: "30 17 * * *"
+    - cron: "50 17 * * *"
   workflow_dispatch:         # run manually from the Actions tab
-  push:                      # also refresh whenever you push to this profile repo
-    branches: [main]
-    paths-ignore: ["assets/**"]
 
 permissions:
   contents: write
