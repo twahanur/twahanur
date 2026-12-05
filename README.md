@@ -42,7 +42,7 @@ Open-source tools I publish for AI-assisted development.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://carrent-frontend.pages.dev"><img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_800,h_450,g_auto/v1788151235/portfolio/projects/bestcare-hero-preview.png" alt="Best Car" /></a>
+<a href="https://carrent-frontend.pages.dev"><img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_800,h_450/v1788151235/portfolio/projects/bestcare-hero-preview.png" alt="Best Car" /></a>
 
 **Best Car** · Agentic AI car-rental platform <br/>
 Microservices platform with a multilingual AI concierge powered by RAG (Gemini embeddings + BM25 hybrid search) and fleet analytics.
@@ -51,7 +51,7 @@ Microservices platform with a multilingual AI concierge powered by RAG (Gemini e
 <a href="https://carrent-frontend.pages.dev">Live</a> · <a href="https://github.com/twahanur/best-care-frontend">Frontend</a> · <a href="https://github.com/twahanur/best-care-backend">Backend</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://seniorkoi.twahanur.dev"><img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_800,h_450,g_auto/v1786363679/portfolio/general/xxana2ggmeswgoowjpsg.png" alt="SeniorKoi" /></a>
+<a href="https://seniorkoi.twahanur.dev"><img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_800,h_450/v1786363679/portfolio/general/xxana2ggmeswgoowjpsg.png" alt="SeniorKoi" /></a>
 
 **SeniorKoi** · Alumni directory & mentorship network <br/>
 Connects students with seniors through an interactive alumni map, jobs, events and messaging — on a serverless edge stack.
@@ -103,19 +103,19 @@ Deep learning and signal processing to detect AFib from ECG recordings.
 <table>
 <tr>
 <td width="25%" align="center" valign="top">
-<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320,g_auto/v1783052136/portfolio/general/z4zcp24nap9izkn0ct9y.jpg" alt="ICPC Regional 2024" /><br/>
+<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320/v1783052136/portfolio/general/z4zcp24nap9izkn0ct9y.jpg" alt="ICPC Regional 2024" /><br/>
 <b>ICPC Asia Dhaka Regional</b><br/><sub>Team NUBTK_Atomic · Dec 2024</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320,g_auto/v1783052432/portfolio/general/awj6lobhd7xbknae8d3y.jpg" alt="Intra University Programming Contest 2023" /><br/>
+<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320/v1783052432/portfolio/general/awj6lobhd7xbknae8d3y.jpg" alt="Intra University Programming Contest 2023" /><br/>
 <b>Intra University Programming Contest</b><br/><sub>Team INNOVATORS · Dec 2023</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320,g_auto/v1783053674/portfolio/general/pgldn07swaw5y5jv4zuy.jpg" alt="Hero Union 2026" /><br/>
+<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320/v1783053674/portfolio/general/pgldn07swaw5y5jv4zuy.jpg" alt="Hero Union 2026" /><br/>
 <b>Hero Union 2026</b><br/><sub>Programming Hero alumni · Jun 2026</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320,g_auto/v1783052639/portfolio/general/mnfmwmmoemd31k4idz4o.jpg" alt="bdapps National Hackathon" /><br/>
+<img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320/v1783052639/portfolio/general/mnfmwmmoemd31k4idz4o.jpg" alt="bdapps National Hackathon" /><br/>
 <b>bdapps National Hackathon</b><br/><sub>Participant · May 2022</sub>
 </td>
 </tr>
