@@ -91,14 +91,14 @@ ${["#21262d", "#3b2a6b", "#5b3fb0", "#7f5af0", "#b69cff"].map((c, i) => `<rect x
 export function render(s) {
   const level = (c) => (c === 0 ? "⬛" : c < 3 ? "🟫" : c < 6 ? "🟨" : c < 10 ? "🟧" : "🟩");
   const strip = s.last30.map((d) => level(d.count)).join("");
-  const now = new Date().toLocaleString("en-GB", { timeZone: "Asia/Dhaka", dateStyle: "medium", timeStyle: "short" });
+  const days = (n) => `${n} day${n === 1 ? "" : "s"}`;
   return [
     START,
-    `<p align="center"><img width="100%" src="./assets/last-30-days.svg?v=${Date.now()}" alt="${s.active30}/30 days coded in the last 30 days, current streak ${s.current} days" /></p>`,
+    `<p align="center"><img width="100%" src="./assets/last-30-days.svg?v=${s.last30.at(-1)?.date}-${s.active30}-${s.current}-${s.total30}" alt="${s.active30}/30 days coded in the last 30 days, current streak ${days(s.current)}" /></p>`,
     ``,
     `<p align="center">`,
-    `  ${badge("🔥 Current Streak", `${s.current} days`, "ff6b35")}`,
-    `  ${badge("🏅 Longest Streak", `${s.longest} days`, "f7c948")}`,
+    `  ${badge("🔥 Current Streak", days(s.current), "ff6b35")}`,
+    `  ${badge("🏅 Longest Streak", days(s.longest), "f7c948")}`,
     `</p>`,
     `<p align="center">`,
     `  ${badge("📅 Last 30 Days", `${s.active30}/30 days coded`, "2ea043")}`,
@@ -106,7 +106,7 @@ export function render(s) {
     `  ${badge("⚡ Contributions (30d)", `${s.total30}`, "1f6feb")}`,
     `</p>`,
     ``,
-    `<p align="center"><sub>Last 30 days →</sub><br/>${strip}<br/><sub>⬛ none &nbsp; 🟫 1-2 &nbsp; 🟨 3-5 &nbsp; 🟧 6-9 &nbsp; 🟩 10+ &nbsp;·&nbsp; Auto-updated ${now} (Dhaka)</sub></p>`,
+    `<p align="center"><sub>Last 30 days →</sub><br/>${strip}<br/><sub>⬛ none &nbsp; 🟫 1-2 &nbsp; 🟨 3-5 &nbsp; 🟧 6-9 &nbsp; 🟩 10+</sub></p>`,
     END,
   ].join("\n");
 }
@@ -117,7 +117,10 @@ async function main() {
   const a = readme.indexOf(START), b = readme.indexOf(END);
   if (a === -1 || b === -1) throw new Error("Streak markers not found in README");
   mkdirSync("assets", { recursive: true });
-  writeFileSync("assets/last-30-days.svg", renderCard(stats));
+  const svg = renderCard(stats);
+  let prev = ""; try { prev = readFileSync("assets/last-30-days.svg", "utf8"); } catch {}
+  if (prev === svg) { console.log("No change in contributions — skipping update."); return; }
+  writeFileSync("assets/last-30-days.svg", svg);
   writeFileSync(README, readme.slice(0, a) + render(stats) + readme.slice(b + END.length));
   console.log(stats);
 }
