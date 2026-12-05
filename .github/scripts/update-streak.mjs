@@ -6,6 +6,8 @@ const USER = process.env.GH_USERNAME || "twahanur";
 const TOKEN = process.env.GH_TOKEN;
 const README = process.env.README_PATH || "README.md";
 const CARD = "assets/last-30-days.svg";
+const HERO = "assets/hero.svg";
+const CAREER_START = new Date("2022-01-01T00:00:00+06:00"); // started programming professionally
 const START = "<!--START_SECTION:streak-->";
 const END = "<!--END_SECTION:streak-->";
 
@@ -79,6 +81,14 @@ ${levels.map((c, i) => `<rect x="${gx + 30 + i * 15}" y="${legendY}" width="11" 
 </svg>`;
 }
 
+// Whole years since CAREER_START, shown as "4+", "5+", ...
+export function yearsOfExperience(now = new Date()) {
+  let y = now.getUTCFullYear() - CAREER_START.getUTCFullYear();
+  const anniversary = new Date(CAREER_START); anniversary.setUTCFullYear(CAREER_START.getUTCFullYear() + y);
+  if (now < anniversary) y--;
+  return `${y}+`;
+}
+
 export function render(s) {
   const v = `${s.last30.at(-1)?.date}-${s.active30}-${s.current}-${s.total30}`;
   return [
@@ -89,18 +99,26 @@ export function render(s) {
 }
 
 async function main() {
+  const years = yearsOfExperience();
   const stats = computeStats(await fetchDays());
   const svg = renderCard(stats);
   let prev = ""; try { prev = readFileSync(CARD, "utf8"); } catch {}
+
   const readme = readFileSync(README, "utf8");
   const a = readme.indexOf(START), b = readme.indexOf(END);
   if (a === -1 || b === -1) throw new Error("Streak markers not found in README");
-  const next = readme.slice(0, a) + render(stats) + readme.slice(b + END.length);
-  if (prev === svg && next === readme) { console.log("No change — skipping update."); return; }
+  const next = (readme.slice(0, a) + render(stats) + readme.slice(b + END.length))
+    .replace(/<!--YEARS-->.*?<!--\/YEARS-->/g, `<!--YEARS-->${years}<!--/YEARS-->`);
+
+  let hero = "", nextHero = "";
+  try { hero = readFileSync(HERO, "utf8"); nextHero = hero.replace(/(id="years">)[^<]*(<)/, `$1${years}$2`); } catch {}
+
+  if (prev === svg && next === readme && nextHero === hero) { console.log("No change — skipping update."); return; }
   mkdirSync("assets", { recursive: true });
   writeFileSync(CARD, svg);
   writeFileSync(README, next);
-  console.log({ ...stats, last30: undefined });
+  if (hero) writeFileSync(HERO, nextHero);
+  console.log({ years, ...stats, last30: undefined });
 }
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split("/").pop())) main().catch((e) => { console.error(e); process.exit(1); });

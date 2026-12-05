@@ -16,7 +16,7 @@
  <text x="40" y="176" fill="#8b949e" font-size="13.5">I build production backends, RAG systems and</text>
  <text x="40" y="196" fill="#8b949e" font-size="13.5">developer tools that run themselves.</text>
  <line x1="40" y1="218" x2="460" y2="218" stroke="#21262d"/>
- <text x="40" y="246" fill="#e6edf3" font-size="22" font-weight="700">3+</text><text x="40" y="266" fill="#8b949e" font-size="11">years shipping</text><text x="152" y="246" fill="#e6edf3" font-size="22" font-weight="700">30M+</text><text x="152" y="266" fill="#8b949e" font-size="11">records managed</text><text x="264" y="246" fill="#e6edf3" font-size="22" font-weight="700">200K+</text><text x="264" y="266" fill="#8b949e" font-size="11">requests / day</text><text x="376" y="246" fill="#e6edf3" font-size="22" font-weight="700">3×</text><text x="376" y="266" fill="#8b949e" font-size="11">ICPC Regionalist</text>
+ <text x="40" y="246" fill="#e6edf3" font-size="22" font-weight="700" id="years">3+</text><text x="40" y="266" fill="#8b949e" font-size="11">years shipping</text><text x="152" y="246" fill="#e6edf3" font-size="22" font-weight="700">30M+</text><text x="152" y="266" fill="#8b949e" font-size="11">records managed</text><text x="264" y="246" fill="#e6edf3" font-size="22" font-weight="700">200K+</text><text x="264" y="266" fill="#8b949e" font-size="11">requests / day</text><text x="376" y="246" fill="#e6edf3" font-size="22" font-weight="700">3×</text><text x="376" y="266" fill="#8b949e" font-size="11">ICPC Regionalist</text>
 </g>
 <g>
  <rect x="490" y="38" width="310" height="228" rx="10" fill="#010409" stroke="#30363d"/>
