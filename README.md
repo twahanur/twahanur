@@ -23,7 +23,19 @@
 
 <!-- ═══════════ LAST 30 DAYS — auto-updated daily by .github/workflows/streak.yml ═══════════ -->
 <!--START_SECTION:streak-->
-<p align="center"><sub>Streak details will appear here after the first run of the "Update Coding Streak" workflow.</sub></p>
+<p align="center"><img width="100%" src="./assets/last-30-days.svg?v=1796474565795" alt="23/30 days coded in the last 30 days, current streak 1 days" /></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%94%A5%20Current%20Streak-1%20days-ff6b35?style=for-the-badge" alt="🔥 Current Streak: 1 days" />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%85%20Longest%20Streak-34%20days-f7c948?style=for-the-badge" alt="🏅 Longest Streak: 34 days" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%93%85%20Last%2030%20Days-23%2F30%20days%20coded-2ea043?style=for-the-badge" alt="📅 Last 30 Days: 23/30 days coded" />
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AF%20Consistency-77%25-8957e5?style=for-the-badge" alt="🎯 Consistency: 77%" />
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20Contributions%20(30d)-912-1f6feb?style=for-the-badge" alt="⚡ Contributions (30d): 912" />
+</p>
+
+<p align="center"><sub>Last 30 days →</sub><br/>🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛🟨🟩🟩🟩⬛🟩⬛🟩🟨⬛🟩🟫⬛🟩🟨🟨🟫🟧⬛🟩<br/><sub>⬛ none &nbsp; 🟫 1-2 &nbsp; 🟨 3-5 &nbsp; 🟧 6-9 &nbsp; 🟩 10+ &nbsp;·&nbsp; Auto-updated 5 Dec 2026, 18:42 (Dhaka)</sub></p>
 <!--END_SECTION:streak-->
 
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
