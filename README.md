@@ -13,7 +13,7 @@
   <a href="https://twitter.com/twahanur"><img src="https://img.shields.io/badge/@twahanur-161b22?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-<p align="center"><b>Open to remote work</b> &nbsp;·&nbsp; Software Engineer (Backend / AI) &nbsp;·&nbsp; <a href="mailto:twahanur.rahman@gmail.com"><i>let's talk</i></a></p>
+<p align="center"><b>Open to remote work</b> &nbsp;·&nbsp; Software Engineer · Tech Lead (Backend / AI) &nbsp;·&nbsp; <a href="mailto:twahanur.rahman@gmail.com"><i>let's talk</i></a></p>
 
 <!--START_SECTION:streak-->
 <picture>
@@ -33,25 +33,10 @@ But code is only half the story — I've spent just as much time **building a pr
 - **Right now:** leading backend development and wrapping up my BSc thesis in computer vision
 - **Exploring:** agentic RAG, LangGraph workflows and MCP servers
 - **Competitive programmer:** ICPC Asia Dhaka Regional contestant (2024) and Preliminary contestant (2022, 2023)
-- **Community builder:** Convener of the NUBTK Programming Community — organized and hosted university programming contests
+- **Leader:** Team Lead with CTO-level ownership at work; Convener of my university's programming community
 - **Off the keyboard:** you'll usually find me on the cricket field
 - **Ask me about:** Node.js, NestJS, system design, RAG pipelines, competitive programming — or last night's match
 - **Fun fact:** I laugh at the most serious moments
-
-<details>
-<summary><b>Community & leadership</b> — <i>click to expand</i></summary>
-<br/>
-
-As **Convener of the NUBTK Programming Community** (2023 – 2026), I helped grow competitive programming at my university from the ground up:
-
-- **Organized and hosted programming contests**, including the Intra University Programming Contest (IUPC), where I also mentored participating teams
-- **Ran regular coding sessions and workshops** on algorithms, problem solving and web development
-- **Mentored junior students** and helped teams prepare for ICPC and national-level contests
-- **Worked with faculty** to build a supportive community focused on skills, teamwork and a love of problem solving
-
-Before that, I taught **Python to 100+ school students** (classes 6 – 10) as a trainer in the ICT Division's *School of Future* program — my first taste of how rewarding it is to explain things well.
-
-</details>
 
 <details>
 <summary><b>Off the keyboard</b> — <i>click to expand</i></summary>
@@ -62,6 +47,35 @@ Cricket is my favourite way to unplug. Whenever I get a free afternoon, I'm out 
 It turns out a tight game and a production incident need the same things: stay calm, read the situation, trust your team, and adapt fast.
 
 </details>
+
+## Leadership
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**In engineering**<br/>
+<sub>Team Lead with CTO-level ownership</sub>
+
+- **Own the technical direction end to end** — system architecture, technology choices and the path from design to production
+- **Lead the backend team** — turning complex business requirements into a plan, reviewing designs and unblocking engineers
+- **Built the way the team works** — code review workflow, CI/CD pipelines and a calm, systematic approach to production issues
+- **Mentor engineers** and work directly with product owners on what gets built, and when
+
+</td>
+<td width="50%" valign="top">
+
+**In the community**<br/>
+<sub>Convener, NUBTK Programming Community · 2023 – 2026</sub>
+
+- **Organized and hosted programming contests** — the Intra University Programming Contest (IUPC) and intra-department contests
+- **Hosted university and department programs** — coding sessions, workshops and contest training
+- **Mentored teams** preparing for ICPC and national-level contests
+- **Taught Python to 100+ school students** as a trainer in the ICT Division's *School of Future* program
+
+</td>
+</tr>
+</table>
 
 ## Built for Claude Code
 
