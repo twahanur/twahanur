@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<style>
-.c{animation:fade .4s ease backwards}
-@keyframes fade{from{opacity:0}}
-</style>
+<style>.c{animation:fade .4s ease backwards}@keyframes fade{from{opacity:0}}</style>
 <rect x=".5" y=".5" width="839" height="199" rx="12" fill="#0d1117" stroke="#30363d"/>
 <text x="36" y="50" fill="#8b949e" font-size="12" font-weight="600" letter-spacing="1.5">DAYS CODED · LAST 30 DAYS</text>
 <text x="36" y="118" fill="#e6edf3" font-size="60" font-weight="700">23<tspan dx="10" fill="#8b949e" font-size="18" font-weight="500">/ 30 days</tspan></text>
