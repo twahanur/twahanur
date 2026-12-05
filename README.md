@@ -1,4 +1,9 @@
-<a href="https://twahanur.dev"><img width="100%" src="./assets/hero.svg" alt="Twahanur Rahman — Software Engineer, AI Automation & Backend" /></a>
+<a href="https://twahanur.dev">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg" />
+  <img width="100%" src="./assets/hero-light.svg" alt="Twahanur Rahman — Software Engineer, AI Automation & Backend" />
+</picture>
+</a>
 
 <p align="center">
   <a href="https://twahanur.dev"><img src="https://img.shields.io/badge/twahanur.dev-161b22?style=flat-square&logo=googlechrome&logoColor=3fb950" alt="Portfolio" /></a>
@@ -11,8 +16,52 @@
 <p align="center"><b>Open to remote work</b> &nbsp;·&nbsp; Software Engineer (Backend / AI) &nbsp;·&nbsp; <a href="mailto:twahanur.rahman@gmail.com"><i>let's talk</i></a></p>
 
 <!--START_SECTION:streak-->
-<p align="center"><img width="100%" src="./assets/last-30-days.svg?v=2026-12-05-23-34-912" alt="23/30 days coded in the last 30 days" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/last-30-days.svg" />
+  <img width="100%" src="./assets/last-30-days-light.svg" alt="Days coded in the last 30 days" />
+</picture>
 <!--END_SECTION:streak-->
+
+## About
+
+Hey, I'm **Twaha** — a software engineer from Khulna, Bangladesh, who likes turning messy business problems into systems that run themselves.
+
+For <!--YEARS-->4+<!--/YEARS--> years I've been shipping multi-tenant SaaS, CRM and LMS platforms. Today I lead a backend team whose services handle **30M+ customer records** and **200K+ requests a day**. Outside of work hours I'm deep into **RAG**, **LLM agents** and **workflow automation**, and I publish open-source tools that make Claude Code more useful for real teams.
+
+But code is only half the story — I've spent just as much time **building a programming community** as building software.
+
+- **Right now:** leading backend development and wrapping up my BSc thesis in computer vision
+- **Exploring:** agentic RAG, LangGraph workflows and MCP servers
+- **Competitive programmer:** ICPC Asia Dhaka Regional contestant (2024) and Preliminary contestant (2022, 2023)
+- **Community builder:** Convener of the NUBTK Programming Community — organized and hosted university programming contests
+- **Off the keyboard:** you'll usually find me on the cricket field
+- **Ask me about:** Node.js, NestJS, system design, RAG pipelines, competitive programming — or last night's match
+- **Fun fact:** I laugh at the most serious moments
+
+<details>
+<summary><b>Community & leadership</b> — <i>click to expand</i></summary>
+<br/>
+
+As **Convener of the NUBTK Programming Community** (2023 – 2026), I helped grow competitive programming at my university from the ground up:
+
+- **Organized and hosted programming contests**, including the Intra University Programming Contest (IUPC), where I also mentored participating teams
+- **Ran regular coding sessions and workshops** on algorithms, problem solving and web development
+- **Mentored junior students** and helped teams prepare for ICPC and national-level contests
+- **Worked with faculty** to build a supportive community focused on skills, teamwork and a love of problem solving
+
+Before that, I taught **Python to 100+ school students** (classes 6 – 10) as a trainer in the ICT Division's *School of Future* program — my first taste of how rewarding it is to explain things well.
+
+</details>
+
+<details>
+<summary><b>Off the keyboard</b> — <i>click to expand</i></summary>
+<br/>
+
+Cricket is my favourite way to unplug. Whenever I get a free afternoon, I'm out on the field with friends — and if there's a match on TV, you'll know where I am.
+
+It turns out a tight game and a production incident need the same things: stay calm, read the situation, trust your team, and adapt fast.
+
+</details>
 
 ## Built for Claude Code
 
@@ -21,7 +70,10 @@ Open-source tools I publish for AI-assisted development.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/twahanur/cu-clickup"><img width="100%" src="./assets/card-clickup-flow.svg" alt="clickup-flow" /></a>
+<a href="https://github.com/twahanur/cu-clickup"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-clickup-flow.svg" />
+  <img width="100%" src="./assets/card-clickup-flow-light.svg" alt="clickup-flow" />
+</picture></a>
 <p align="center">
   <a href="https://www.npmjs.com/package/clickup-flow"><img src="https://img.shields.io/npm/dm/clickup-flow?style=flat-square&label=downloads%2Fmonth&color=3fb950&labelColor=161b22" alt="npm downloads per month" /></a>
   <a href="https://www.npmjs.com/package/clickup-flow"><img src="https://img.shields.io/npm/dt/clickup-flow?style=flat-square&label=total&color=3fb950&labelColor=161b22" alt="npm total downloads" /></a>
@@ -29,7 +81,10 @@ Open-source tools I publish for AI-assisted development.
 </p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/twahanur/gta6-clipper"><img width="100%" src="./assets/card-stream-clipper.svg" alt="Stream Clipper" /></a>
+<a href="https://github.com/twahanur/gta6-clipper"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-stream-clipper.svg" />
+  <img width="100%" src="./assets/card-stream-clipper-light.svg" alt="Stream Clipper" />
+</picture></a>
 <p align="center">
   <a href="https://github.com/twahanur/gta6-clipper"><img src="https://img.shields.io/github/stars/twahanur/gta6-clipper?style=flat-square&label=stars&color=58a6ff&labelColor=161b22" alt="GitHub stars" /></a>
   <a href="https://github.com/twahanur/gta6-clipper"><img src="https://img.shields.io/github/forks/twahanur/gta6-clipper?style=flat-square&label=forks&color=58a6ff&labelColor=161b22" alt="GitHub forks" /></a>
@@ -80,7 +135,10 @@ Connects students with seniors through an interactive alumni map, jobs, events a
 
 ## Case Study: Scaling a Multi-Tenant CDM
 
-<img width="100%" src="./assets/cdm-architecture.svg" alt="CDM architecture: tenant apps, API service, relational database, Redis + BullMQ queues and background workers" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cdm-architecture.svg" />
+  <img width="100%" src="./assets/cdm-architecture-light.svg" alt="CDM architecture: tenant apps, API service, relational database, Redis + BullMQ queues and background workers" />
+</picture>
 
 **The problem.** Many organizations needed to manage their customer data on one shared platform — each tenant strictly isolated, at a scale of tens of millions of records, without the API slowing down as data and traffic grew.
 
@@ -93,47 +151,6 @@ Connects students with seniors through an interactive alumni map, jobs, events a
 **The result.** The platform now serves **200K+ requests a day** across **30M+ customer records**, with **30% faster API responses**.
 
 <sub>Node.js · Express · TypeScript · Prisma · Redis · BullMQ · Docker</sub>
-
-## About
-
-Hey, I'm **Twaha** — a software engineer from Khulna, Bangladesh, who likes turning messy business problems into systems that run themselves.
-
-For <!--YEARS-->4+<!--/YEARS--> years I've been shipping multi-tenant SaaS, CRM and LMS platforms. Today I lead a backend team whose services handle **30M+ customer records** and **200K+ requests a day**. Outside of work hours I'm deep into **RAG**, **LLM agents** and **workflow automation**, and I publish open-source tools that make Claude Code more useful for real teams.
-
-But code is only half the story — I've spent just as much time **building a programming community** as building software.
-
-- **Right now:** leading backend development and wrapping up my BSc thesis in computer vision
-- **Exploring:** agentic RAG, LangGraph workflows and MCP servers
-- **Competitive programmer:** ICPC Asia Dhaka Regional contestant (2024) and Preliminary contestant (2022, 2023)
-- **Community builder:** Convener of the NUBTK Programming Community — organized and hosted university programming contests
-- **Off the keyboard:** you'll usually find me on the cricket field
-- **Ask me about:** Node.js, NestJS, system design, RAG pipelines, competitive programming — or last night's match
-- **Fun fact:** I laugh at the most serious moments
-
-<details>
-<summary><b>Community & leadership</b> — <i>click to expand</i></summary>
-<br/>
-
-As **Convener of the NUBTK Programming Community** (2023 – 2026), I helped grow competitive programming at my university from the ground up:
-
-- **Organized and hosted programming contests**, including the Intra University Programming Contest (IUPC), where I also mentored participating teams
-- **Ran regular coding sessions and workshops** on algorithms, problem solving and web development
-- **Mentored junior students** and helped teams prepare for ICPC and national-level contests
-- **Worked with faculty** to build a supportive community focused on skills, teamwork and a love of problem solving
-
-Before that, I taught **Python to 100+ school students** (classes 6 – 10) as a trainer in the ICT Division's *School of Future* program — my first taste of how rewarding it is to explain things well.
-
-</details>
-
-<details>
-<summary><b>Off the keyboard</b> — <i>click to expand</i></summary>
-<br/>
-
-Cricket is my favourite way to unplug. Whenever I get a free afternoon, I'm out on the field with friends — and if there's a match on TV, you'll know where I am.
-
-It turns out a tight game and a production incident need the same things: stay calm, read the situation, trust your team, and adapt fast.
-
-</details>
 
 ## Research
 
@@ -154,27 +171,34 @@ Deep learning and signal processing to detect AFib from ECG recordings.
 
 <table>
 <tr>
-<td width="25%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 <img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320/v1783052136/portfolio/general/z4zcp24nap9izkn0ct9y.jpg" alt="ICPC Regional 2024" /><br/>
 <b>ICPC Asia Dhaka Regional</b><br/><sub>Team NUBTK_Atomic · Dec 2024</sub>
 </td>
-<td width="25%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 <img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320/v1783052432/portfolio/general/awj6lobhd7xbknae8d3y.jpg" alt="Intra University Programming Contest 2023" /><br/>
 <b>Intra University Programming Contest</b><br/><sub>Team INNOVATORS · Dec 2023</sub>
 </td>
-<td width="25%" align="center" valign="top">
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
 <img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320/v1783053674/portfolio/general/pgldn07swaw5y5jv4zuy.jpg" alt="Hero Union 2026" /><br/>
 <b>Hero Union 2026</b><br/><sub>Programming Hero alumni · Jun 2026</sub>
 </td>
-<td width="25%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 <img width="100%" src="https://res.cloudinary.com/dry5xkly0/image/upload/c_fill,w_480,h_320/v1783052639/portfolio/general/mnfmwmmoemd31k4idz4o.jpg" alt="bdapps National Hackathon" /><br/>
 <b>bdapps National Hackathon</b><br/><sub>Participant · May 2022</sub>
 </td>
 </tr>
 </table>
 
-
 ## Certificates
+
+**ICPC Asia Dhaka** Regional 2024 · Preliminary 2023 · Preliminary 2022 &nbsp;·&nbsp; **NUBTK Programming Contest** Runner-up 2023
+
+<details>
+<summary><b>All certificates</b> — <i>click to expand</i></summary>
+<br/>
 
 | Certificate | Issuer | Date |
 |---|---|---|
@@ -187,6 +211,8 @@ Deep learning and signal processing to detect AFib from ECG recordings.
 | [Advanced Next Level Web Development](https://res.cloudinary.com/dry5xkly0/image/upload/v1781755346/portfolio/general/ckslulwtypyn3lznxkto.png) | Programming Hero | 2023 |
 | [Complete Web Development Course](https://i.ibb.co.com/VY80Kdd8/Complete-Web-Development-pdf.png) | Programming Hero | 2023 |
 
+</details>
+
 ## Stack
 
 **AI & LLM** — LangChain, LangGraph, LlamaIndex, OpenAI, Claude, Gemini, Hugging Face, Ollama, MCP <br/>
@@ -198,13 +224,12 @@ Deep learning and signal processing to detect AFib from ECG recordings.
   <img src="https://skillicons.dev/icons?i=ts,js,python,go,cpp,nodejs,nestjs,express,react,nextjs,tailwind,prisma,postgres,mongodb,redis,docker,cloudflare,pytorch,git,linux&theme=dark&perline=10" alt="Tech stack" />
 </p>
 
-## GitHub Activity
+## GitHub in Numbers
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=twahanur&theme=github_dark&hide_border=true&include_all_commits=true&show_icons=true&count_private=true&border_radius=10" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=twahanur&theme=github_dark&hide_border=true&layout=compact&langs_count=8&border_radius=10" alt="Top languages" />
-</p>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats.svg" />
+  <img width="100%" src="./assets/github-stats-light.svg" alt="GitHub stats: contributions, commits, pull requests, stars, repositories, npm downloads and most used languages" />
+</picture>
 
 <details>
 <summary>WakaTime coding stats</summary>
