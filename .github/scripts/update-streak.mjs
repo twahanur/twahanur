@@ -58,8 +58,8 @@ export function renderCard(s) {
   }).join("");
 
   const label = perfect ? "PERFECT MONTH · CODED EVERY DAY" : "DAYS CODED · LAST 30 DAYS";
-  const big = perfect ? `${s.current}` : `${s.active30}`;
-  const unit = perfect ? "day streak" : "/ 30 days";
+  const big = `${s.active30}`;
+  const unit = "/ 30 days";
   const range = s.last30.length ? `${fmt(s.last30[0].date)} – ${fmt(s.last30.at(-1).date)}` : "";
   const legendY = gy + 2 * (cell + gap) + 18;
 
@@ -72,7 +72,7 @@ export function renderCard(s) {
 <text x="36" y="50" fill="#8b949e" font-size="12" font-weight="600" letter-spacing="1.5">${label}</text>
 <text x="36" y="118" fill="#e6edf3" font-size="60" font-weight="700">${big}<tspan dx="10" fill="#8b949e" font-size="18" font-weight="500">${unit}</tspan></text>
 <line x1="36" y1="140" x2="400" y2="140" stroke="#21262d"/>
-<text x="36" y="166" fill="#8b949e" font-size="13">Current streak <tspan fill="#e6edf3" font-weight="600">${plural(s.current)}</tspan><tspan dx="22">Longest</tspan> <tspan fill="#e6edf3" font-weight="600">${plural(s.longest)}</tspan><tspan dx="22">Contributions</tspan> <tspan fill="#e6edf3" font-weight="600">${s.total30}</tspan></text>
+<text x="36" y="166" fill="#8b949e" font-size="13">Longest streak <tspan fill="#e6edf3" font-weight="600">${plural(s.longest)}</tspan><tspan dx="22">Contributions</tspan> <tspan fill="#e6edf3" font-weight="600">${s.total30}</tspan></text>
 <text x="${gx}" y="50" fill="#8b949e" font-size="12">${range}</text>
 ${cells}
 <text x="${gx}" y="${legendY + 10}" fill="#6e7681" font-size="11">Less</text>
@@ -90,10 +90,10 @@ export function yearsOfExperience(now = new Date()) {
 }
 
 export function render(s) {
-  const v = `${s.last30.at(-1)?.date}-${s.active30}-${s.current}-${s.total30}`;
+  const v = `${s.last30.at(-1)?.date}-${s.active30}-${s.longest}-${s.total30}`;
   return [
     START,
-    `<p align="center"><img width="100%" src="./${CARD}?v=${v}" alt="${s.active30}/30 days coded in the last 30 days · current streak ${plural(s.current)}" /></p>`,
+    `<p align="center"><img width="100%" src="./${CARD}?v=${v}" alt="${s.active30}/30 days coded in the last 30 days" /></p>`,
     END,
   ].join("\n");
 }

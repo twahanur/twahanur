@@ -1,4 +1,4 @@
-<a href="https://twahanur.dev"><img width="100%" src="./assets/hero.svg" alt="Twahanur Rahman — AI Automation & Full-Stack Developer" /></a>
+<a href="https://twahanur.dev"><img width="100%" src="./assets/hero.svg" alt="Twahanur Rahman — Software Engineer, AI Automation & Backend" /></a>
 
 <p align="center">
   <a href="https://twahanur.dev"><img src="https://img.shields.io/badge/twahanur.dev-161b22?style=flat-square&logo=googlechrome&logoColor=3fb950" alt="Portfolio" /></a>
@@ -7,6 +7,8 @@
   <a href="mailto:twahanur.rahman@gmail.com"><img src="https://img.shields.io/badge/twahanur.rahman@gmail.com-161b22?style=flat-square&logo=gmail&logoColor=ea4335" alt="Email" /></a>
   <a href="https://twitter.com/twahanur"><img src="https://img.shields.io/badge/@twahanur-161b22?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
+
+<p align="center"><b>Open to remote work</b> &nbsp;·&nbsp; Software Engineer (Backend / AI) &nbsp;·&nbsp; <a href="mailto:twahanur.rahman@gmail.com"><i>let's talk</i></a></p>
 
 <!--START_SECTION:streak-->
 <p align="center"><img width="100%" src="./assets/last-30-days.svg?v=2026-12-05-23-1-912" alt="23/30 days coded in the last 30 days · current streak 1 day" /></p>
@@ -79,7 +81,7 @@ Connects students with seniors through an interactive alumni map, jobs, events a
 
 ## About
 
-Hey, I'm **Twaha** — a backend-focused full-stack developer from Khulna, Bangladesh, who likes turning messy business problems into systems that run themselves.
+Hey, I'm **Twaha** — a software engineer from Khulna, Bangladesh, who likes turning messy business problems into systems that run themselves.
 
 For <!--YEARS-->4+<!--/YEARS--> years I've been shipping multi-tenant SaaS, CRM and LMS platforms. Today I lead a backend team whose services handle **30M+ customer records** and **200K+ requests a day**. Outside of work hours I'm deep into **RAG**, **LLM agents** and **workflow automation**, and I publish open-source tools that make Claude Code more useful for real teams.
 
@@ -87,7 +89,7 @@ But code is only half the story — I've spent just as much time **building a pr
 
 - **Right now:** leading backend development and wrapping up my BSc thesis in computer vision
 - **Exploring:** agentic RAG, LangGraph workflows and MCP servers
-- **Competitive programmer:** ICPC Asia Dhaka Regional contestant — 2021, 2023, 2024
+- **Competitive programmer:** ICPC Asia Dhaka Regional contestant (2024) and Preliminary contestant (2022, 2023)
 - **Community builder:** Convener of the NUBTK Programming Community — organized and hosted university programming contests
 - **Off the keyboard:** you'll usually find me on the cricket field
 - **Ask me about:** Node.js, NestJS, system design, RAG pipelines, competitive programming — or last night's match
@@ -277,7 +279,6 @@ Python                   5 repos             █░░░░░░░░░░�
   <sub>
     <a href="https://codeforces.com/profile/twahanur">Codeforces</a> &nbsp;·&nbsp;
     <a href="https://www.leetcode.com/twahanur">LeetCode</a> &nbsp;·&nbsp;
-    <a href="https://www.hackerrank.com/twahanur">HackerRank</a> &nbsp;·&nbsp;
-    <a href="https://www.buymeacoffee.com/twahanur">Buy me a coffee</a>
+    <a href="https://www.hackerrank.com/twahanur">HackerRank</a>
   </sub>
 </p>
