@@ -17,8 +17,8 @@
 
 <!--START_SECTION:streak-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/last-30-days.svg?v=2026-12-08-21-34-832" />
-  <img width="100%" src="./assets/last-30-days-light.svg?v=2026-12-08-21-34-832" alt="21/30 days coded in the last 30 days" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/last-30-days.svg?v=2026-12-09-22-34-824" />
+  <img width="100%" src="./assets/last-30-days-light.svg?v=2026-12-09-22-34-824" alt="22/30 days coded in the last 30 days" />
 </picture>
 <!--END_SECTION:streak-->
 
