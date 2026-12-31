@@ -17,8 +17,8 @@
 
 <!--START_SECTION:streak-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/last-30-days.svg?v=2026-12-31-25-34-1179" />
-  <img width="100%" src="./assets/last-30-days-light.svg?v=2026-12-31-25-34-1179" alt="25/30 days coded in the last 30 days" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/last-30-days.svg?v=2027-01-01-26-34-1619" />
+  <img width="100%" src="./assets/last-30-days-light.svg?v=2027-01-01-26-34-1619" alt="26/30 days coded in the last 30 days" />
 </picture>
 <!--END_SECTION:streak-->
 
@@ -26,7 +26,7 @@
 
 Hey, I'm **Twaha** — a software engineer from Khulna, Bangladesh, who likes turning messy business problems into systems that run themselves.
 
-For <!--YEARS-->4+<!--/YEARS--> years I've been shipping multi-tenant SaaS, CRM and LMS platforms. Today I lead a backend team whose services handle **30M+ customer records** and **200K+ requests a day**. Outside of work hours I'm deep into **RAG**, **LLM agents** and **workflow automation**, and I publish open-source tools that make Claude Code more useful for real teams.
+For <!--YEARS-->5+<!--/YEARS--> years I've been shipping multi-tenant SaaS, CRM and LMS platforms. Today I lead a backend team whose services handle **30M+ customer records** and **200K+ requests a day**. Outside of work hours I'm deep into **RAG**, **LLM agents** and **workflow automation**, and I publish open-source tools that make Claude Code more useful for real teams.
 
 But code is only half the story — I've spent just as much time **building a programming community** as building software.
 
